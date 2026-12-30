@@ -1,0 +1,10 @@
+body { background: #eef3f1; color: #17302b; }
+.navbar { background: #12463c; }
+.navbar-brand { color: #fff; font-weight: 700; }
+.panel { background: #fff; border: 1px solid #d5e0dc; border-radius: 8px; padding: 1rem; }
+.auth { max-width: 380px; }
+.btn-main, .btn-main:hover { background: #12463c; color: #fff; }
+.summary { display: grid; grid-template-columns: repeat(auto-fit, minmax(160px, 1fr)); gap: 1rem; }
+.summary strong { display: block; font-size: 1.6rem; }
+.plus { color: #137a4b; }
+.minus { color: #b23a2f; }
